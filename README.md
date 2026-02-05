@@ -11,3 +11,5 @@ I mostly focus on front-end web development (in vanilla JS, TypeScript, React, a
 I graduated from USF in 2020 with a degree in mechanical engineering, where I spent way too much of my time [building rockets](https://github.com/usfsoar) 🚀.
 
 In my free time I mess about with sailboats ⛵.
+
+Test
